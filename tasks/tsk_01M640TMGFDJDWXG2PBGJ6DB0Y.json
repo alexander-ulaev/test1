@@ -1,0 +1,15 @@
+{
+  "agent": "discovery",
+  "title": "Создать README",
+  "prompt": "Создай docs/readme.md с одной строкой: ChemodanLoop работает.\nНе исследуй внешние сайты и не предлагай следующие задачи.\nЗапиши result.json по пути и схеме из task.md:\nstatus — completed, artifacts — [\"docs/readme.md\"], newTasks — [].\nИспользуй точные taskId и runId из task.md, добавь краткий summary.\nGit-коммит не нужен. Файл из artifacts будет сохранён локально в журнале запуска.",
+  "dedupeKey": "smoke:readme:1",
+  "priority": 0,
+  "dependsOn": [],
+  "inputRefs": [],
+  "id": "tsk_01M640TMGFDJDWXG2PBGJ6DB0Y",
+  "status": "pending",
+  "attempts": 0,
+  "maxAttempts": 3,
+  "createdAt": "2026-10-29T14:25:43.748Z",
+  "updatedAt": "2026-10-29T14:25:43.748Z"
+}
