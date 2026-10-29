@@ -11,11 +11,11 @@
   "attempts": 1,
   "maxAttempts": 3,
   "createdAt": "2026-10-29T14:25:43.748Z",
-  "updatedAt": "2026-10-29T14:27:12.700Z",
+  "updatedAt": "2026-10-29T14:27:51.796Z",
   "claim": {
     "workerId": "MacBook-Pro-1.local-11191",
     "runId": "run_01M640V60GATCT2WF3C2S0TXV8",
     "generation": 1,
-    "leaseUntil": "2026-10-29T14:30:12.700Z"
+    "leaseUntil": "2026-10-29T14:30:51.796Z"
   }
 }
