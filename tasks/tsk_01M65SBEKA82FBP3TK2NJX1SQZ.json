@@ -6,9 +6,15 @@
   "dependsOn": [],
   "inputRefs": [],
   "id": "tsk_01M65SBEKA82FBP3TK2NJX1SQZ",
-  "status": "pending",
-  "attempts": 0,
+  "status": "running",
+  "attempts": 1,
   "maxAttempts": 3,
   "createdAt": "2026-10-30T06:53:35.140Z",
-  "updatedAt": "2026-10-30T06:53:35.140Z"
+  "updatedAt": "2026-10-30T06:53:52.361Z",
+  "claim": {
+    "workerId": "MacBook-Pro-1.local-11191",
+    "runId": "run_01M65SBZA7N1N4SCFQ9GYQ4BQK",
+    "generation": 1,
+    "leaseUntil": "2026-10-30T06:56:52.362Z"
+  }
 }
