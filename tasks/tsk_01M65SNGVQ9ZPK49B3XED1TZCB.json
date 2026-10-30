@@ -1,0 +1,17 @@
+{
+  "agent": "implementer",
+  "title": "Обновить README.md по спецификации docs/readme-update-spec.md",
+  "prompt": "Задача: обновить README.md в корне проекта строго по спецификации docs/readme-update-spec.md (задача discovery tsk_01M65SBEKA82FBP3TK2NJX1SQZ, коммит 65fe0a77aa386d050e225a5f5d12261001bce6ec, ветка main).\n\nСделай:\n1. Прочитай docs/readme-update-spec.md целиком — там факты, точные строки, требуемые изменения (раздел 3), критерии приёмки (раздел 4) и ограничения (раздел 5).\n2. Примени правки к README.md: заменить clone URL на фактический origin git@github.com:alexander-ulaev/test1.git; исправить шаг cd; удалить раздел Live Demo (URL относится к upstream-шаблону и в этом репозитории не подтверждён); разделы Overview/Features/Technologies/Usage/Commit Convention сохранить — они подтверждены кодом (см. таблицу 2.1 спецификации).\n3. Опционально: добавить TypeScript в Technologies (typescript ^5.2.2, package.json:30) и скрипты npm run build/lint/preview.\n4. Изменяй ТОЛЬКО README.md. Не включай в коммит посторонние незакоммиченные изменения (.gitignore, chemodanloop, .opencode/, docs/readme.md, prompts/).\n5. Закоммить в ветку main в conventional-commit формате, например: docs: update README for this repository. Сообщи commitSha в result.json.\n6. Push: удалённый origin в данный момент отклоняет пуш (GH001 — tracked-файл chemodanloop ~116 МБ в init-коммите 136c8e4 превышает лимит GitHub 100 МБ; существовавшая до задачи проблема истории). Попытайся push один раз; при отказе НЕ переписывай историю и НЕ переключайся на LFS — просто сообщи локальный commitSha и отметь причину в error/summary.\n\nКритерии приёмки — раздел 4 спецификации; самопроверка: grep по README.md не должен находить «khyatibardolia» и «netlify.app», шаги Installation должны соответствовать фактическому origin (git remote -v).\n\nЗапиши result.json по схеме и пути из твоего task.md, используй точные taskId/runId. Не редактируй состояние очереди напрямую, не публикуй секреты.",
+  "dedupeKey": "readme-update-main-impl",
+  "priority": 0,
+  "dependsOn": [],
+  "inputRefs": [
+    "65fe0a77aa386d050e225a5f5d12261001bce6ec"
+  ],
+  "id": "tsk_01M65SNGVQ9ZPK49B3XED1TZCB",
+  "status": "pending",
+  "attempts": 0,
+  "maxAttempts": 3,
+  "createdAt": "2026-10-30T06:59:04.671Z",
+  "updatedAt": "2026-10-30T06:59:04.671Z"
+}
